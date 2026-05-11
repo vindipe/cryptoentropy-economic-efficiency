@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite both the Zenodo dataset and the associated DLT2025 paper."
+title: "CryptoEntropy: Datasets for Economic Efficiency Analysis"
+type: dataset
+authors:
+  - family-names: "Di Perna"
+    given-names: "Vincenzo P."
+  - family-names: "Foderaro"
+    given-names: "Michele"
+  - family-names: "Fabris"
+    given-names: "Francesco"
+  - family-names: "Bernardo"
+    given-names: "Marco"
+year: 2025
+version: "v3"
+doi: "10.5281/zenodo.15743397"
+url: "https://doi.org/10.5281/zenodo.15743397"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/vindipe/cryptoentropy-economic-efficiency"
+references:
+  - type: conference-paper
+    title: "An Entropy-Based Approach to Evaluating the Economic Efficiency of Cryptocurrencies"
+    authors:
+      - family-names: "Di Perna"
+        given-names: "Vincenzo P."
+      - family-names: "Foderaro"
+        given-names: "Michele"
+      - family-names: "Fabris"
+        given-names: "Francesco"
+      - family-names: "Bernardo"
+        given-names: "Marco"
+    year: 2025
+    conference:
+      name: "7th Distributed Ledger Technology Workshop (DLT2025)"
+      location: "Pizzo, Italy"
+      date-start: "2025-06-12"
+      date-end: "2025-06-14"
+    collection-title: "CEUR Workshop Proceedings"
+    volume: "4105"
+    url: "https://ceur-ws.org/Vol-4105/paper09.pdf"

@@ -1,0 +1,22 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The datasets and documentation in this repository are licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to:
+
+- Share: copy and redistribute the material in any medium or format.
+- Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+
+- Attribution: you must give appropriate credit, provide a link to the license, and indicate if changes were made.
+
+Official license text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+
+Di Perna, V. P., Foderaro, M., Fabris, F., & Bernardo, M. (2025). CryptoEntropy: Datasets for Economic Efficiency Analysis. Zenodo. https://doi.org/10.5281/zenodo.15743397
+
+Important data-provenance note:
+The original/raw Coin Metrics data are not redistributed in this repository. This repository contains only normalized and entropy-derived datasets prepared for research reproducibility and independent analysis.
